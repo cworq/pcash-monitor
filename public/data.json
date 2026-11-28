@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-29 03:50:25 (UTC+5)",
-  "period_start": "2026-11-22 03:50 (UTC+5)",
-  "period_end": "2026-11-29 03:50 (UTC+5)",
+  "generated_at": "2026-11-29 03:55:20 (UTC+5)",
+  "period_start": "2026-11-22 03:55 (UTC+5)",
+  "period_end": "2026-11-29 03:55 (UTC+5)",
   "endpoint": "https://hyperion.paycash.online",
   "error": null,
   "total_raw_count": 4,
   "unique_addresses": 3,
   "suspicious_count": 4,
   "remainder_count": 0,
-  "current_auction_price": 51.88,
+  "current_auction_price": 51.829,
   "top_group_size": 24,
   "second_group_size": 96,
   "suspicious_threshold": 2.0,
@@ -23,8 +23,8 @@
       "timestamp_sort": "2026-11-22T09:49:26.500",
       "trx_id": "14e0f69767e644ebf40d24459322bd85a01ad7b22f87742af09b3a86cab847eb",
       "seq_for_address": 1,
-      "expected_price": 146.0956,
-      "price_diff": -105.1956,
+      "expected_price": 146.0946,
+      "price_diff": -105.1946,
       "suspicious": true
     },
     {
@@ -37,8 +37,8 @@
       "timestamp_sort": "2026-11-22T16:47:02.000",
       "trx_id": "5350653544d63bd776d25c03b525578534f77db0584e7b178709e116cea0f53e",
       "seq_for_address": 2,
-      "expected_price": 141.9197,
-      "price_diff": -101.2297,
+      "expected_price": 141.9187,
+      "price_diff": -101.2287,
       "suspicious": true
     },
     {
@@ -51,8 +51,8 @@
       "timestamp_sort": "2026-11-25T15:32:29.000",
       "trx_id": "aa4b87b7c9dd1855221b2444a13b287dd8a5be4d35c717fa812fc472fbac418e",
       "seq_for_address": 1,
-      "expected_price": 99.4652,
-      "price_diff": -59.0652,
+      "expected_price": 99.4642,
+      "price_diff": -59.0642,
       "suspicious": true
     },
     {
@@ -65,8 +65,8 @@
       "timestamp_sort": "2026-11-27T15:15:53.500",
       "trx_id": "b5c2c90cb30d0b9935fe78e689177a80ed976fd6d9ef91d1bdbefef36a07f243",
       "seq_for_address": 1,
-      "expected_price": 70.8311,
-      "price_diff": -30.4311,
+      "expected_price": 70.8301,
+      "price_diff": -30.4301,
       "suspicious": true
     }
   ]
