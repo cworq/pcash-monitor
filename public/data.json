@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-28 23:15:25 (UTC+5)",
-  "period_start": "2026-11-21 23:15 (UTC+5)",
-  "period_end": "2026-11-28 23:15 (UTC+5)",
+  "generated_at": "2026-11-28 23:20:30 (UTC+5)",
+  "period_start": "2026-11-21 23:20 (UTC+5)",
+  "period_end": "2026-11-28 23:20 (UTC+5)",
   "endpoint": "https://hyperion.paycash.online",
   "error": null,
   "total_raw_count": 5,
   "unique_addresses": 4,
-  "suspicious_count": 0,
+  "suspicious_count": 5,
   "remainder_count": 0,
-  "current_auction_price": null,
+  "current_auction_price": 54.605,
   "top_group_size": 24,
   "second_group_size": 96,
   "suspicious_threshold": 2.0,
@@ -23,9 +23,9 @@
       "timestamp_sort": "2026-11-21T18:24:53.500",
       "trx_id": "45c7d5967b52f39e396d78edc7c0a0730085b93bb302aa970f287cbced0f7ec9",
       "seq_for_address": 1,
-      "expected_price": null,
-      "price_diff": null,
-      "suspicious": false
+      "expected_price": 155.3661,
+      "price_diff": -111.8761,
+      "suspicious": true
     },
     {
       "from": "jtxuvs.pcash",
@@ -37,9 +37,9 @@
       "timestamp_sort": "2026-11-22T09:49:26.500",
       "trx_id": "14e0f69767e644ebf40d24459322bd85a01ad7b22f87742af09b3a86cab847eb",
       "seq_for_address": 1,
-      "expected_price": null,
-      "price_diff": null,
-      "suspicious": false
+      "expected_price": 146.1206,
+      "price_diff": -105.2206,
+      "suspicious": true
     },
     {
       "from": "jtxuvs.pcash",
@@ -51,9 +51,9 @@
       "timestamp_sort": "2026-11-22T16:47:02.000",
       "trx_id": "5350653544d63bd776d25c03b525578534f77db0584e7b178709e116cea0f53e",
       "seq_for_address": 2,
-      "expected_price": null,
-      "price_diff": null,
-      "suspicious": false
+      "expected_price": 141.9447,
+      "price_diff": -101.2547,
+      "suspicious": true
     },
     {
       "from": "453544.pcash",
@@ -65,9 +65,9 @@
       "timestamp_sort": "2026-11-25T15:32:29.000",
       "trx_id": "aa4b87b7c9dd1855221b2444a13b287dd8a5be4d35c717fa812fc472fbac418e",
       "seq_for_address": 1,
-      "expected_price": null,
-      "price_diff": null,
-      "suspicious": false
+      "expected_price": 99.4902,
+      "price_diff": -59.0902,
+      "suspicious": true
     },
     {
       "from": "bombeo.pcash",
@@ -79,9 +79,9 @@
       "timestamp_sort": "2026-11-27T15:15:53.500",
       "trx_id": "b5c2c90cb30d0b9935fe78e689177a80ed976fd6d9ef91d1bdbefef36a07f243",
       "seq_for_address": 1,
-      "expected_price": null,
-      "price_diff": null,
-      "suspicious": false
+      "expected_price": 70.8561,
+      "price_diff": -30.4561,
+      "suspicious": true
     }
   ]
 }
