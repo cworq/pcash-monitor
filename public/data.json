@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-30 18:25:22 (UTC+5)",
-  "period_start": "2026-11-23 18:25 (UTC+5)",
-  "period_end": "2026-11-30 18:25 (UTC+5)",
+  "generated_at": "2026-11-30 18:30:43 (UTC+5)",
+  "period_start": "2026-11-23 18:30 (UTC+5)",
+  "period_end": "2026-11-30 18:30 (UTC+5)",
   "endpoint": "https://hyperion.paycash.online",
   "error": null,
-  "total_raw_count": 140,
-  "unique_addresses": 137,
+  "total_raw_count": 141,
+  "unique_addresses": 138,
   "suspicious_count": 3,
-  "remainder_count": 20,
-  "current_auction_price": 28.517,
+  "remainder_count": 21,
+  "current_auction_price": 28.467,
   "top_group_size": 24,
   "second_group_size": 96,
   "suspicious_threshold": 2.0,
@@ -1087,8 +1087,8 @@
       "timestamp_sort": "2026-11-29T18:13:01.500",
       "trx_id": "725af45d8954f0fe3055baf58ca8c50b6d06ef793d8f1784e3f3cc2c52d612dc",
       "seq_for_address": 1,
-      "expected_price": 40.0468,
-      "price_diff": 0.1062,
+      "expected_price": 40.0467,
+      "price_diff": 0.1063,
       "suspicious": false
     },
     {
@@ -1885,8 +1885,8 @@
       "timestamp_sort": "2026-11-30T00:53:46.500",
       "trx_id": "34af60794d5e80c4bb245267ae5f1092ee968012a82b127ef20a91c9b80722b7",
       "seq_for_address": 1,
-      "expected_price": 36.0393,
-      "price_diff": 0.0667,
+      "expected_price": 36.0392,
+      "price_diff": 0.0668,
       "suspicious": false
     },
     {
@@ -1971,6 +1971,20 @@
       "seq_for_address": 1,
       "expected_price": 29.4979,
       "price_diff": 0.0081,
+      "suspicious": false
+    },
+    {
+      "from": "yukiro.pcash",
+      "to": "4store.pcash",
+      "amount": 28.477,
+      "symbol": "USDCASH",
+      "memo": "order_id: 199e07b4-24ea-4fed-bb2e-ed86c1947bd5",
+      "timestamp": "2026-11-30 18:30 (UTC+5)",
+      "timestamp_sort": "2026-11-30T13:30:17.000",
+      "trx_id": "a4967f1bae59dc080719b3218657e0c5001f8cc088baa164b860e43f82b4a740",
+      "seq_for_address": 1,
+      "expected_price": 28.4742,
+      "price_diff": 0.0028,
       "suspicious": false
     }
   ]
