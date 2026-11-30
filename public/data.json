@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-30 20:15:27 (UTC+5)",
-  "period_start": "2026-11-23 20:15 (UTC+5)",
-  "period_end": "2026-11-30 20:15 (UTC+5)",
+  "generated_at": "2026-11-30 20:20:28 (UTC+5)",
+  "period_start": "2026-11-23 20:20 (UTC+5)",
+  "period_end": "2026-11-30 20:20 (UTC+5)",
   "endpoint": "https://hyperion.paycash.online",
   "error": null,
   "total_raw_count": 141,
   "unique_addresses": 138,
   "suspicious_count": 3,
   "remainder_count": 21,
-  "current_auction_price": 27.407,
+  "current_auction_price": 27.357,
   "top_group_size": 24,
   "second_group_size": 96,
   "suspicious_threshold": 2.0,
@@ -135,8 +135,8 @@
       "timestamp_sort": "2026-11-29T14:27:10.500",
       "trx_id": "7458c7a1ca86a16618f099580df5703b0b4bc4e5003b791e4f14a61a6e675d14",
       "seq_for_address": 1,
-      "expected_price": 42.2953,
-      "price_diff": 0.1487,
+      "expected_price": 42.2952,
+      "price_diff": 0.1488,
       "suspicious": false
     },
     {
@@ -261,8 +261,8 @@
       "timestamp_sort": "2026-11-29T16:29:19.500",
       "trx_id": "6080f78c301f59b37919cf5aa48b63d3d6be3b01b27e863ca669abd5c773a110",
       "seq_for_address": 1,
-      "expected_price": 41.0738,
-      "price_diff": 0.1192,
+      "expected_price": 41.0737,
+      "price_diff": 0.1193,
       "suspicious": false
     },
     {
@@ -1311,8 +1311,8 @@
       "timestamp_sort": "2026-11-29T18:23:01.500",
       "trx_id": "643550c82584030c1736fb270984faaef01a25f8cbb4e137c9c191fd38bca24d",
       "seq_for_address": 1,
-      "expected_price": 39.9368,
-      "price_diff": 0.1562,
+      "expected_price": 39.9367,
+      "price_diff": 0.1563,
       "suspicious": false
     },
     {
@@ -1885,8 +1885,8 @@
       "timestamp_sort": "2026-11-30T00:53:46.500",
       "trx_id": "34af60794d5e80c4bb245267ae5f1092ee968012a82b127ef20a91c9b80722b7",
       "seq_for_address": 1,
-      "expected_price": 36.0293,
-      "price_diff": 0.0767,
+      "expected_price": 36.0292,
+      "price_diff": 0.0768,
       "suspicious": false
     },
     {
@@ -1899,8 +1899,8 @@
       "timestamp_sort": "2026-11-30T00:58:25.500",
       "trx_id": "fdeb3c53616e3ed45aa7906f99c56b53b6425e724935b2a56a9204e24267f947",
       "seq_for_address": 1,
-      "expected_price": 35.9828,
-      "price_diff": 0.0732,
+      "expected_price": 35.9827,
+      "price_diff": 0.0733,
       "suspicious": false
     },
     {
