@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-30 13:55:23 (UTC+5)",
-  "period_start": "2026-11-23 13:55 (UTC+5)",
-  "period_end": "2026-11-30 13:55 (UTC+5)",
+  "generated_at": "2026-11-30 14:00:43 (UTC+5)",
+  "period_start": "2026-11-23 14:00 (UTC+5)",
+  "period_end": "2026-11-30 14:00 (UTC+5)",
   "endpoint": "https://hyperion.paycash.online",
   "error": null,
   "total_raw_count": 136,
   "unique_addresses": 134,
   "suspicious_count": 2,
   "remainder_count": 16,
-  "current_auction_price": 31.242,
+  "current_auction_price": 31.192,
   "top_group_size": 24,
   "second_group_size": 96,
   "suspicious_threshold": 2.0,
@@ -513,8 +513,8 @@
       "timestamp_sort": "2026-11-29T17:33:49.500",
       "trx_id": "11d53c2fe78a55d188d5937dfd68c616ae35062ece6612ceeb513e7f364040b9",
       "seq_for_address": 1,
-      "expected_price": 40.4638,
-      "price_diff": 0.0832,
+      "expected_price": 40.4637,
+      "price_diff": 0.0833,
       "suspicious": false
     },
     {
@@ -1451,8 +1451,8 @@
       "timestamp_sort": "2026-11-29T18:25:46.500",
       "trx_id": "1478bf53a582b60bc152f46a44258a4dfcabff66f2c3d9ed4bb02f1fdf58a4ac",
       "seq_for_address": 1,
-      "expected_price": 39.9443,
-      "price_diff": 0.0877,
+      "expected_price": 39.9442,
+      "price_diff": 0.0878,
       "suspicious": false
     },
     {
