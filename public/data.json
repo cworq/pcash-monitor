@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-01 04:50:31 (UTC+5)",
-  "period_start": "2026-11-24 04:50 (UTC+5)",
-  "period_end": "2026-12-01 04:50 (UTC+5)",
+  "generated_at": "2026-12-01 04:55:20 (UTC+5)",
+  "period_start": "2026-11-24 04:55 (UTC+5)",
+  "period_end": "2026-12-01 04:55 (UTC+5)",
   "endpoint": "https://hyperion.paycash.online",
   "error": null,
-  "total_raw_count": 144,
-  "unique_addresses": 141,
+  "total_raw_count": 145,
+  "unique_addresses": 142,
   "suspicious_count": 3,
-  "remainder_count": 24,
-  "current_auction_price": 22.21,
+  "remainder_count": 25,
+  "current_auction_price": 22.16,
   "top_group_size": 24,
   "second_group_size": 96,
   "suspicious_threshold": 2.0,
@@ -499,8 +499,8 @@
       "timestamp_sort": "2026-11-29T17:28:28.500",
       "trx_id": "c2a9820d03e6977fd74e362dff4e2b50022871227ea6a39e6682c374841b7279",
       "seq_for_address": 1,
-      "expected_price": 40.4353,
-      "price_diff": 0.1617,
+      "expected_price": 40.4352,
+      "price_diff": 0.1618,
       "suspicious": false
     },
     {
@@ -2026,6 +2026,20 @@
       "trx_id": "c5a410c0309f757e6415681cac7876509afceb7e055ee4c4c3ae7c9e331bfabd",
       "seq_for_address": 1,
       "expected_price": 22.882,
+      "price_diff": 0.004,
+      "suspicious": false
+    },
+    {
+      "from": "tvxrxg.pcash",
+      "to": "4store.pcash",
+      "amount": 22.18,
+      "symbol": "USDCASH",
+      "memo": "order_id: 5661e17d-b0b2-4650-8146-b69e656a2820",
+      "timestamp": "2026-12-01 04:54 (UTC+5)",
+      "timestamp_sort": "2026-11-30T23:54:24.000",
+      "trx_id": "a21dc58a3985f360c52fed06786fb5617dd33715b848434f0bd7623ac4239645",
+      "seq_for_address": 1,
+      "expected_price": 22.176,
       "price_diff": 0.004,
       "suspicious": false
     }
