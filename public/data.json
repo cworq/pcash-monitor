@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-01 07:10:25 (UTC+5)",
-  "period_start": "2026-11-24 07:10 (UTC+5)",
-  "period_end": "2026-12-01 07:10 (UTC+5)",
+  "generated_at": "2026-12-01 07:15:24 (UTC+5)",
+  "period_start": "2026-11-24 07:15 (UTC+5)",
+  "period_end": "2026-12-01 07:15 (UTC+5)",
   "endpoint": "https://hyperion.paycash.online",
   "error": null,
   "total_raw_count": 150,
   "unique_addresses": 147,
   "suspicious_count": 3,
   "remainder_count": 30,
-  "current_auction_price": 20.797,
+  "current_auction_price": 20.747,
   "top_group_size": 24,
   "second_group_size": 96,
   "suspicious_threshold": 2.0,
@@ -135,8 +135,8 @@
       "timestamp_sort": "2026-11-29T14:27:10.500",
       "trx_id": "7458c7a1ca86a16618f099580df5703b0b4bc4e5003b791e4f14a61a6e675d14",
       "seq_for_address": 1,
-      "expected_price": 42.2353,
-      "price_diff": 0.2087,
+      "expected_price": 42.2352,
+      "price_diff": 0.2088,
       "suspicious": false
     },
     {
@@ -303,8 +303,8 @@
       "timestamp_sort": "2026-11-29T16:38:46.500",
       "trx_id": "8ec6ebe883b662a473a2fa1519f1216304dd43b4a82d8270fcc4d0a3abbb0c74",
       "seq_for_address": 1,
-      "expected_price": 40.9193,
-      "price_diff": 0.1827,
+      "expected_price": 40.9192,
+      "price_diff": 0.1828,
       "suspicious": false
     },
     {
@@ -527,8 +527,8 @@
       "timestamp_sort": "2026-11-29T17:33:49.500",
       "trx_id": "11d53c2fe78a55d188d5937dfd68c616ae35062ece6612ceeb513e7f364040b9",
       "seq_for_address": 1,
-      "expected_price": 40.3688,
-      "price_diff": 0.1782,
+      "expected_price": 40.3687,
+      "price_diff": 0.1783,
       "suspicious": false
     },
     {
@@ -1493,8 +1493,8 @@
       "timestamp_sort": "2026-11-29T18:27:19.500",
       "trx_id": "b17a951db86da417d8d3900ea4d0b71ccd25fd8d761f768e20c0615eb5f67840",
       "seq_for_address": 1,
-      "expected_price": 39.8338,
-      "price_diff": 0.1682,
+      "expected_price": 39.8337,
+      "price_diff": 0.1683,
       "suspicious": false
     },
     {
