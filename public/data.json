@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-01 05:10:29 (UTC+5)",
-  "period_start": "2026-11-24 05:10 (UTC+5)",
-  "period_end": "2026-12-01 05:10 (UTC+5)",
+  "generated_at": "2026-12-01 05:15:27 (UTC+5)",
+  "period_start": "2026-11-24 05:15 (UTC+5)",
+  "period_end": "2026-12-01 05:15 (UTC+5)",
   "endpoint": "https://hyperion.paycash.online",
   "error": null,
-  "total_raw_count": 146,
-  "unique_addresses": 143,
+  "total_raw_count": 147,
+  "unique_addresses": 144,
   "suspicious_count": 3,
-  "remainder_count": 26,
-  "current_auction_price": 22.008,
+  "remainder_count": 27,
+  "current_auction_price": 21.958,
   "top_group_size": 24,
   "second_group_size": 96,
   "suspicious_threshold": 2.0,
@@ -1689,8 +1689,8 @@
       "timestamp_sort": "2026-11-29T18:46:22.500",
       "trx_id": "8f9944f40c8f903c933fc666ed79baf5dfb5386711caedf587f5878611dacf71",
       "seq_for_address": 1,
-      "expected_price": 39.6543,
-      "price_diff": 0.1557,
+      "expected_price": 39.6542,
+      "price_diff": 0.1558,
       "suspicious": false
     },
     {
@@ -2055,6 +2055,20 @@
       "seq_for_address": 1,
       "expected_price": 22.1506,
       "price_diff": -0.0006,
+      "suspicious": false
+    },
+    {
+      "from": "abxxer.pcash",
+      "to": "4store.pcash",
+      "amount": 21.998,
+      "symbol": "USDCASH",
+      "memo": "order_id: 7c878079-21ee-4a3e-9ce7-23d8165e5d7e",
+      "timestamp": "2026-12-01 05:11 (UTC+5)",
+      "timestamp_sort": "2026-12-01T00:11:23.000",
+      "trx_id": "d50c44554ac5a692a16a18b11bfe916e32229b75dfacdfa32911629cdd5cc4d6",
+      "seq_for_address": 1,
+      "expected_price": 22.0042,
+      "price_diff": -0.0062,
       "suspicious": false
     }
   ]
