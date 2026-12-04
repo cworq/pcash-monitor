@@ -1,31 +1,16 @@
 {
-  "generated_at": "2026-12-04 12:35:22 (UTC+5)",
-  "period_start": "2026-11-27 12:35 (UTC+5)",
-  "period_end": "2026-12-04 12:35 (UTC+5)",
+  "generated_at": "2026-12-04 12:40:32 (UTC+5)",
+  "period_start": "2026-11-27 12:40 (UTC+5)",
+  "period_end": "2026-12-04 12:40 (UTC+5)",
   "endpoint": "https://hyperion.paycash.online",
   "error": null,
-  "total_raw_count": 1,
-  "unique_addresses": 1,
+  "total_raw_count": 0,
+  "unique_addresses": 0,
   "suspicious_count": 0,
   "remainder_count": 0,
   "current_auction_price": null,
   "top_group_size": 24,
   "second_group_size": 96,
   "suspicious_threshold": 2.0,
-  "rows": [
-    {
-      "from": "alpe1.yandex",
-      "to": "4store.pcash",
-      "amount": 40.7,
-      "symbol": "USDCASH",
-      "memo": "order_id: be1d9d6f-c2f1-4429-be30-85d209eddf16",
-      "timestamp": "2026-12-01 20:38 (UTC+5)",
-      "timestamp_sort": "2026-12-01T15:38:13.000",
-      "trx_id": "8745fd9068fd1fd79ef4cb252ab16bdecd5fe47babfa88461c44c26f53357cff",
-      "seq_for_address": 1,
-      "expected_price": null,
-      "price_diff": null,
-      "suspicious": false
-    }
-  ]
+  "rows": []
 }
