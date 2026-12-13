@@ -27,7 +27,7 @@ SECOND_GROUP_SIZE = 96
 
 AUCTION_TOURNAMENT_ID = 36     # ID текущего турнира — обновляй при каждом новом турнире!
 AUCTION_PRICE_PER_MIN = 0.01   # снижение цены за минуту ($)
-AUCTION_MIN_PRICE = 0.68        # минимальная цена редукциона
+AUCTION_MIN_PRICE = 20        # минимальная цена редукциона
 SUSPICIOUS_THRESHOLD = 2.0      # допуск отклонения от ожидаемой цены ($)
 
 MIXER_API_URL = "https://api.mixer-cup.gg/"
