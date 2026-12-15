@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-15 18:50:28 (UTC+5)",
-  "period_start": "2026-12-08 18:50 (UTC+5)",
-  "period_end": "2026-12-15 18:50 (UTC+5)",
+  "generated_at": "2026-12-15 18:55:22 (UTC+5)",
+  "period_start": "2026-12-08 18:55 (UTC+5)",
+  "period_end": "2026-12-15 18:55 (UTC+5)",
   "endpoint": "https://hyperion.paycash.online",
   "error": null,
-  "total_raw_count": 129,
-  "unique_addresses": 126,
+  "total_raw_count": 130,
+  "unique_addresses": 127,
   "suspicious_count": 4,
-  "remainder_count": 9,
-  "current_auction_price": 25.591,
+  "remainder_count": 10,
+  "current_auction_price": 25.541,
   "top_group_size": 24,
   "second_group_size": 96,
   "suspicious_threshold": 2.0,
@@ -723,8 +723,8 @@
       "timestamp_sort": "2026-12-14T08:43:34.500",
       "trx_id": "4b454b34428ecc2320537f566281e3265114703c0d560e9a6a1bfb6e3b7d2539",
       "seq_for_address": 1,
-      "expected_price": 43.0653,
-      "price_diff": -0.4993,
+      "expected_price": 43.0652,
+      "price_diff": -0.4992,
       "suspicious": false
     },
     {
@@ -1087,8 +1087,8 @@
       "timestamp_sort": "2026-12-14T09:48:22.500",
       "trx_id": "9ffa5d5d650c0d4fc637242574bc96dc3fab8731e8d26c7b4c615d97fa5eca91",
       "seq_for_address": 1,
-      "expected_price": 42.4173,
-      "price_diff": -0.5063,
+      "expected_price": 42.4172,
+      "price_diff": -0.5062,
       "suspicious": false
     },
     {
@@ -1325,8 +1325,8 @@
       "timestamp_sort": "2026-12-14T10:34:52.500",
       "trx_id": "0797232b026b488fb76b869a6b5e05b6ff33bbe6f4a8ae80bdb765f06b7b59ab",
       "seq_for_address": 2,
-      "expected_price": 41.9523,
-      "price_diff": -0.5113,
+      "expected_price": 41.9522,
+      "price_diff": -0.5112,
       "suspicious": false
     },
     {
@@ -1817,6 +1817,20 @@
       "seq_for_address": 1,
       "expected_price": 32.6037,
       "price_diff": -0.7377,
+      "suspicious": false
+    },
+    {
+      "from": "chuchu.pcash",
+      "to": "4store.pcash",
+      "amount": 25.581,
+      "symbol": "USDCASH",
+      "memo": "order_id: d36134fb-a72d-4486-8ef9-78c5d1e3045e",
+      "timestamp": "2026-12-15 18:52 (UTC+5)",
+      "timestamp_sort": "2026-12-15T13:52:23.500",
+      "trx_id": "e31dc719ae6dc77a48c55e996f726a8661468290ee396abec3dd2487aca1b65b",
+      "seq_for_address": 1,
+      "expected_price": 25.5771,
+      "price_diff": 0.0039,
       "suspicious": false
     }
   ]
