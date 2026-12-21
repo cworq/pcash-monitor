@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21 14:20:43 (UTC+5)",
-  "period_start": "2026-12-14 14:20 (UTC+5)",
-  "period_end": "2026-12-21 14:20 (UTC+5)",
+  "generated_at": "2026-12-21 14:25:24 (UTC+5)",
+  "period_start": "2026-12-14 14:25 (UTC+5)",
+  "period_end": "2026-12-21 14:25 (UTC+5)",
   "endpoint": "https://hyperion.paycash.online",
   "error": null,
-  "total_raw_count": 70,
-  "unique_addresses": 69,
+  "total_raw_count": 69,
+  "unique_addresses": 68,
   "suspicious_count": 0,
   "remainder_count": 0,
   "current_auction_price": null,
@@ -13,20 +13,6 @@
   "second_group_size": 96,
   "suspicious_threshold": 2.0,
   "rows": [
-    {
-      "from": "tsuyri.pcash",
-      "to": "4store.pcash",
-      "amount": 42.157,
-      "symbol": "USDCASH",
-      "memo": "order_id: b35477fb-228b-445a-9dcc-e92e23dd1c15",
-      "timestamp": "2026-12-14 14:24 (UTC+5)",
-      "timestamp_sort": "2026-12-14T09:24:00.500",
-      "trx_id": "4db9bd9381a78f11febf03c0a7224489d9cb5e4908fb6ce03661e191875767cd",
-      "seq_for_address": 1,
-      "expected_price": null,
-      "price_diff": null,
-      "suspicious": false
-    },
     {
       "from": "kiska1.pcash",
       "to": "4store.pcash",
