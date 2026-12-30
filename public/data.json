@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-30 17:00:45 (UTC+5)",
-  "period_start": "2026-12-23 17:00 (UTC+5)",
-  "period_end": "2026-12-30 17:00 (UTC+5)",
+  "generated_at": "2026-12-30 17:05:26 (UTC+5)",
+  "period_start": "2026-12-23 17:05 (UTC+5)",
+  "period_end": "2026-12-30 17:05 (UTC+5)",
   "endpoint": "https://hyperion.paycash.online",
   "error": null,
   "total_raw_count": 4,
   "unique_addresses": 4,
   "suspicious_count": 4,
   "remainder_count": 0,
-  "current_auction_price": 54.289,
+  "current_auction_price": 54.245,
   "top_group_size": 24,
   "second_group_size": 96,
   "suspicious_threshold": 2.0,
@@ -23,8 +23,8 @@
       "timestamp_sort": "2026-12-27T13:57:20.500",
       "trx_id": "cd70b028b7c81d912fd018353d379b03618efbc649ad781417830d1344c5afee",
       "seq_for_address": 1,
-      "expected_price": 96.3256,
-      "price_diff": -45.8156,
+      "expected_price": 96.3316,
+      "price_diff": -45.8216,
       "suspicious": true
     },
     {
@@ -37,8 +37,8 @@
       "timestamp_sort": "2026-12-25T14:13:31.500",
       "trx_id": "ffbbba75aa908685384499c7f4509c8fe48bb0e8dee7e7ebcf084ad5e3c29c75",
       "seq_for_address": 1,
-      "expected_price": 124.9638,
-      "price_diff": -77.5438,
+      "expected_price": 124.9698,
+      "price_diff": -77.5498,
       "suspicious": true
     },
     {
@@ -51,8 +51,8 @@
       "timestamp_sort": "2026-12-27T10:39:24.000",
       "trx_id": "49a34a52c347a73ef65bed52b184bf5bc28d6949f2550be048a2a54b1008ba5c",
       "seq_for_address": 1,
-      "expected_price": 98.305,
-      "price_diff": -53.595,
+      "expected_price": 98.311,
+      "price_diff": -53.601,
       "suspicious": true
     },
     {
@@ -65,8 +65,8 @@
       "timestamp_sort": "2026-12-25T17:29:19.500",
       "trx_id": "a7ba7b57309a1f58d43d1b2c553291053612a09bbac299a71ffe1934b0111b43",
       "seq_for_address": 1,
-      "expected_price": 123.0058,
-      "price_diff": -82.6058,
+      "expected_price": 123.0118,
+      "price_diff": -82.6118,
       "suspicious": true
     }
   ]
