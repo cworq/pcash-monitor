@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-31 20:10:28 (UTC+5)",
-  "period_start": "2026-12-24 20:10 (UTC+5)",
-  "period_end": "2026-12-31 20:10 (UTC+5)",
+  "generated_at": "2026-12-31 20:15:27 (UTC+5)",
+  "period_start": "2026-12-24 20:15 (UTC+5)",
+  "period_end": "2026-12-31 20:15 (UTC+5)",
   "endpoint": "https://hyperion.paycash.online",
   "error": null,
-  "total_raw_count": 30,
-  "unique_addresses": 29,
+  "total_raw_count": 38,
+  "unique_addresses": 37,
   "suspicious_count": 5,
   "remainder_count": 0,
-  "current_auction_price": 39.954,
+  "current_auction_price": 39.91,
   "top_group_size": 24,
   "second_group_size": 96,
   "suspicious_threshold": 2.0,
@@ -23,8 +23,8 @@
       "timestamp_sort": "2026-12-30T12:58:15.500",
       "trx_id": "17520e21b90f5cfb824702d4199cf5da774fa6c56c0a721bb6d12889d55c93b0",
       "seq_for_address": 1,
-      "expected_price": 55.6814,
-      "price_diff": -1.8934,
+      "expected_price": 55.6874,
+      "price_diff": -1.8994,
       "suspicious": false
     },
     {
@@ -37,8 +37,8 @@
       "timestamp_sort": "2026-12-27T13:57:20.500",
       "trx_id": "cd70b028b7c81d912fd018353d379b03618efbc649ad781417830d1344c5afee",
       "seq_for_address": 1,
-      "expected_price": 98.2906,
-      "price_diff": -47.7806,
+      "expected_price": 98.2966,
+      "price_diff": -47.7866,
       "suspicious": true
     },
     {
@@ -51,8 +51,8 @@
       "timestamp_sort": "2026-12-25T14:13:31.500",
       "trx_id": "ffbbba75aa908685384499c7f4509c8fe48bb0e8dee7e7ebcf084ad5e3c29c75",
       "seq_for_address": 1,
-      "expected_price": 126.9288,
-      "price_diff": -79.5088,
+      "expected_price": 126.9348,
+      "price_diff": -79.5148,
       "suspicious": true
     },
     {
@@ -65,8 +65,8 @@
       "timestamp_sort": "2026-12-31T05:42:13.000",
       "trx_id": "7eac1de38193280bb730e1e443d9343e4cc2dc3e7e2fb85ea53b6467c787264a",
       "seq_for_address": 1,
-      "expected_price": 45.6418,
-      "price_diff": -0.6918,
+      "expected_price": 45.6478,
+      "price_diff": -0.6978,
       "suspicious": false
     },
     {
@@ -79,8 +79,8 @@
       "timestamp_sort": "2026-12-27T10:39:24.000",
       "trx_id": "49a34a52c347a73ef65bed52b184bf5bc28d6949f2550be048a2a54b1008ba5c",
       "seq_for_address": 1,
-      "expected_price": 100.27,
-      "price_diff": -55.56,
+      "expected_price": 100.276,
+      "price_diff": -55.566,
       "suspicious": true
     },
     {
@@ -93,8 +93,8 @@
       "timestamp_sort": "2026-12-30T14:23:56.000",
       "trx_id": "b29716fbd2b4dcc2eb6335eeee8e9a476291f1acb4903be3a8e1b8ddab76bb73",
       "seq_for_address": 2,
-      "expected_price": 54.8247,
-      "price_diff": -10.3847,
+      "expected_price": 54.8307,
+      "price_diff": -10.3907,
       "suspicious": true
     },
     {
@@ -107,8 +107,8 @@
       "timestamp_sort": "2026-12-31T08:16:28.000",
       "trx_id": "fd5242a8d1c3344df956bc7bf72974d831894380c1052aaaaa1ecd29cb0a69fb",
       "seq_for_address": 1,
-      "expected_price": 44.0993,
-      "price_diff": -0.5043,
+      "expected_price": 44.1053,
+      "price_diff": -0.5103,
       "suspicious": false
     },
     {
@@ -121,8 +121,8 @@
       "timestamp_sort": "2026-12-31T09:32:27.500",
       "trx_id": "9fb82683d3f161da84dbf84ce3749be5b3200d57d7f47626ab288eb4f986a223",
       "seq_for_address": 1,
-      "expected_price": 43.3394,
-      "price_diff": -0.4034,
+      "expected_price": 43.3454,
+      "price_diff": -0.4094,
       "suspicious": false
     },
     {
@@ -135,8 +135,8 @@
       "timestamp_sort": "2026-12-31T09:49:01.500",
       "trx_id": "75f4065e07cadd1095e268cfdf3d735bcc9bd4bb8241e3fdb390d0125ebf227a",
       "seq_for_address": 1,
-      "expected_price": 43.1737,
-      "price_diff": -0.3877,
+      "expected_price": 43.1797,
+      "price_diff": -0.3937,
       "suspicious": false
     },
     {
@@ -149,8 +149,8 @@
       "timestamp_sort": "2026-12-31T10:47:14.000",
       "trx_id": "75cf8c5981481a4d94ba1361c987093d3aa14c4977717cb0593e5f230b8d6d2a",
       "seq_for_address": 1,
-      "expected_price": 42.5917,
-      "price_diff": -0.3247,
+      "expected_price": 42.5977,
+      "price_diff": -0.3307,
       "suspicious": false
     },
     {
@@ -163,8 +163,8 @@
       "timestamp_sort": "2026-12-31T10:51:17.500",
       "trx_id": "6e5a42207c0bc453402344e93efdbe56640e954c96162f79d5ae66381c3d8e2f",
       "seq_for_address": 1,
-      "expected_price": 42.5511,
-      "price_diff": -0.3191,
+      "expected_price": 42.5571,
+      "price_diff": -0.3251,
       "suspicious": false
     },
     {
@@ -177,8 +177,8 @@
       "timestamp_sort": "2026-12-31T11:33:24.500",
       "trx_id": "2c712db97835ad57901bbf6e84217e29aa8df091b6ae46e7a8e75c17cff0566d",
       "seq_for_address": 1,
-      "expected_price": 42.1299,
-      "price_diff": -0.2669,
+      "expected_price": 42.1359,
+      "price_diff": -0.2729,
       "suspicious": false
     },
     {
@@ -191,8 +191,8 @@
       "timestamp_sort": "2026-12-31T11:45:20.000",
       "trx_id": "8dbc21632a44bfc3cff954c41cabf70d086747b47e5535afd73307d1f772b5f5",
       "seq_for_address": 1,
-      "expected_price": 42.0107,
-      "price_diff": -0.2537,
+      "expected_price": 42.0167,
+      "price_diff": -0.2597,
       "suspicious": false
     },
     {
@@ -205,8 +205,8 @@
       "timestamp_sort": "2026-12-31T12:00:05.500",
       "trx_id": "48ff98df5f2b341ff355249eca88296ededcc2b318e91468b4c2832d2f5e4c38",
       "seq_for_address": 1,
-      "expected_price": 41.8631,
-      "price_diff": -0.2291,
+      "expected_price": 41.8691,
+      "price_diff": -0.2351,
       "suspicious": false
     },
     {
@@ -219,8 +219,8 @@
       "timestamp_sort": "2026-12-31T12:01:25.000",
       "trx_id": "6d7e43cefe8d061650bd87a882667755a9d886c30fa63913c175c1bb8ad35ef9",
       "seq_for_address": 1,
-      "expected_price": 41.8498,
-      "price_diff": -0.2338,
+      "expected_price": 41.8558,
+      "price_diff": -0.2398,
       "suspicious": false
     },
     {
@@ -233,8 +233,8 @@
       "timestamp_sort": "2026-12-31T12:03:54.500",
       "trx_id": "94c75dc8d5254692feaf26069285b3f6f8b99c6931837b7b365b4ee7cfdc2138",
       "seq_for_address": 1,
-      "expected_price": 41.8249,
-      "price_diff": -0.2259,
+      "expected_price": 41.8309,
+      "price_diff": -0.2319,
       "suspicious": false
     },
     {
@@ -247,8 +247,8 @@
       "timestamp_sort": "2026-12-31T12:16:29.500",
       "trx_id": "6fe8c6da5b3ebfcaf94f5f492ebb15e165eff807701504ff6c346033d814799b",
       "seq_for_address": 1,
-      "expected_price": 41.6991,
-      "price_diff": -0.2141,
+      "expected_price": 41.7051,
+      "price_diff": -0.2201,
       "suspicious": false
     },
     {
@@ -261,8 +261,8 @@
       "timestamp_sort": "2026-12-31T12:28:34.000",
       "trx_id": "e3a1ee337b1d199bb65962671a29186910a8fef00e98c12c7cffaa8200cad975",
       "seq_for_address": 1,
-      "expected_price": 41.5783,
-      "price_diff": -0.1993,
+      "expected_price": 41.5843,
+      "price_diff": -0.2053,
       "suspicious": false
     },
     {
@@ -275,8 +275,8 @@
       "timestamp_sort": "2026-12-31T13:04:00.500",
       "trx_id": "45227a506f5a2bd9ebd9941eeb0c0c1f7ab55b3c3c8354ba077b6e8fd0b967ea",
       "seq_for_address": 1,
-      "expected_price": 41.2239,
-      "price_diff": -0.1529,
+      "expected_price": 41.2299,
+      "price_diff": -0.1589,
       "suspicious": false
     },
     {
@@ -289,8 +289,8 @@
       "timestamp_sort": "2026-12-31T13:51:19.500",
       "trx_id": "a7acfffcb8ac379a5b48504d8af6de93a1659fc7838849867eb6440571207992",
       "seq_for_address": 1,
-      "expected_price": 40.7508,
-      "price_diff": -0.1018,
+      "expected_price": 40.7567,
+      "price_diff": -0.1077,
       "suspicious": false
     },
     {
@@ -303,8 +303,8 @@
       "timestamp_sort": "2026-12-25T17:29:19.500",
       "trx_id": "a7ba7b57309a1f58d43d1b2c553291053612a09bbac299a71ffe1934b0111b43",
       "seq_for_address": 1,
-      "expected_price": 124.9707,
-      "price_diff": -84.5707,
+      "expected_price": 124.9767,
+      "price_diff": -84.5767,
       "suspicious": true
     },
     {
@@ -317,8 +317,8 @@
       "timestamp_sort": "2026-12-31T14:20:35.500",
       "trx_id": "9000a0727c389dd0f2e405944f56b4918818a3b3f74784bd4c0aa5ea4c7afb8a",
       "seq_for_address": 1,
-      "expected_price": 40.4581,
-      "price_diff": -0.0641,
+      "expected_price": 40.4641,
+      "price_diff": -0.0701,
       "suspicious": false
     },
     {
@@ -331,8 +331,8 @@
       "timestamp_sort": "2026-12-31T14:23:05.000",
       "trx_id": "c7a6cee1f3fafa373a200ca1f0c3b9d4a307b14c24bd9db1f8db9e8d12f065e9",
       "seq_for_address": 1,
-      "expected_price": 40.4332,
-      "price_diff": -0.0572,
+      "expected_price": 40.4392,
+      "price_diff": -0.0632,
       "suspicious": false
     },
     {
@@ -345,8 +345,8 @@
       "timestamp_sort": "2026-12-31T14:25:26.500",
       "trx_id": "617687861fbb2448de2f3b1c32954240ccd15c01f465b6eeff42c47220c13d65",
       "seq_for_address": 1,
-      "expected_price": 40.4096,
-      "price_diff": -0.0596,
+      "expected_price": 40.4156,
+      "price_diff": -0.0656,
       "suspicious": false
     },
     {
@@ -359,8 +359,8 @@
       "timestamp_sort": "2026-12-31T14:28:30.000",
       "trx_id": "5f07825fceb039341c06d22a8bf0483f08bf033abc939440fa58a332fbd88976",
       "seq_for_address": 1,
-      "expected_price": 40.379,
-      "price_diff": -0.055,
+      "expected_price": 40.385,
+      "price_diff": -0.061,
       "suspicious": false
     },
     {
@@ -373,8 +373,8 @@
       "timestamp_sort": "2026-12-31T14:32:04.000",
       "trx_id": "ae4b3ac0cfd91ef3530c9295ba6d6db07bf11156e7a826c4dcc42bbd24c3e2e4",
       "seq_for_address": 1,
-      "expected_price": 40.3433,
-      "price_diff": -0.0463,
+      "expected_price": 40.3493,
+      "price_diff": -0.0523,
       "suspicious": false
     },
     {
@@ -387,8 +387,8 @@
       "timestamp_sort": "2026-12-31T14:32:41.000",
       "trx_id": "ff5c77095d777a18355bec71590860a5ea3d990e9c3e360ec7c13e550cd3a7bb",
       "seq_for_address": 1,
-      "expected_price": 40.3372,
-      "price_diff": -0.0482,
+      "expected_price": 40.3432,
+      "price_diff": -0.0542,
       "suspicious": false
     },
     {
@@ -401,8 +401,8 @@
       "timestamp_sort": "2026-12-31T15:00:22.500",
       "trx_id": "5814822e4214aa9b39652c5404aac538e84810c4b78b5bbd057e6132d927e075",
       "seq_for_address": 1,
-      "expected_price": 40.0603,
-      "price_diff": -0.0183,
+      "expected_price": 40.0662,
+      "price_diff": -0.0242,
       "suspicious": false
     },
     {
@@ -415,8 +415,8 @@
       "timestamp_sort": "2026-12-31T15:08:11.000",
       "trx_id": "cbce7e771de69112771908eadffbe6eceac0ccd545aeab5621e0ae8e0e0c3c86",
       "seq_for_address": 1,
-      "expected_price": 39.9822,
-      "price_diff": -0.0012,
+      "expected_price": 39.9882,
+      "price_diff": -0.0072,
       "suspicious": false
     },
     {
@@ -429,8 +429,120 @@
       "timestamp_sort": "2026-12-31T15:09:54.000",
       "trx_id": "0ee9dd027b9d830f7613135418f285b61de4aa3284d5c354378cb0b734d8ce1d",
       "seq_for_address": 1,
-      "expected_price": 39.965,
-      "price_diff": -0.002,
+      "expected_price": 39.971,
+      "price_diff": -0.008,
+      "suspicious": false
+    },
+    {
+      "from": "fortun.pcash",
+      "to": "4store.pcash",
+      "amount": 39.963,
+      "symbol": "USDCASH",
+      "memo": "order_id: 33be6333-589d-42ae-9c52-c339a8fe2963",
+      "timestamp": "2026-12-31 20:10 (UTC+5)",
+      "timestamp_sort": "2026-12-31T15:10:39.000",
+      "trx_id": "359389c9375ef9f9446b54ef0ced57fe5d8fa2e5fd83679f61bcef33f65fe2e5",
+      "seq_for_address": 1,
+      "expected_price": 39.9635,
+      "price_diff": -0.0005,
+      "suspicious": false
+    },
+    {
+      "from": "nitrix.pcash",
+      "to": "4store.pcash",
+      "amount": 39.963,
+      "symbol": "USDCASH",
+      "memo": "order_id: dc4930b9-557e-4bea-a5e3-528a374d054f",
+      "timestamp": "2026-12-31 20:10 (UTC+5)",
+      "timestamp_sort": "2026-12-31T15:10:39.000",
+      "trx_id": "6a4ffc09cf5f7e501aac8f7629b68599107cc4171ed203d792fcb5968e0b03b2",
+      "seq_for_address": 1,
+      "expected_price": 39.9635,
+      "price_diff": -0.0005,
+      "suspicious": false
+    },
+    {
+      "from": "abxyzo.pcash",
+      "to": "4store.pcash",
+      "amount": 39.946,
+      "symbol": "USDCASH",
+      "memo": "order_id: f96bab63-7e47-4400-a42f-60cdd1016a8e",
+      "timestamp": "2026-12-31 20:11 (UTC+5)",
+      "timestamp_sort": "2026-12-31T15:11:43.500",
+      "trx_id": "687c4dc32dbc23df2c497b120f931256911f46941b5b5ddffd19720fefbe2808",
+      "seq_for_address": 1,
+      "expected_price": 39.9527,
+      "price_diff": -0.0067,
+      "suspicious": false
+    },
+    {
+      "from": "botega.pcash",
+      "to": "4store.pcash",
+      "amount": 39.946,
+      "symbol": "USDCASH",
+      "memo": "order_id: 717cdf0d-5e10-4d4a-88d2-a80faa3cbbdb",
+      "timestamp": "2026-12-31 20:11 (UTC+5)",
+      "timestamp_sort": "2026-12-31T15:11:47.500",
+      "trx_id": "62df1d2e5f18f30aaa4f3fcd49638f1457531bd0142a4555e5dea21fdfba08f8",
+      "seq_for_address": 1,
+      "expected_price": 39.9521,
+      "price_diff": -0.0061,
+      "suspicious": false
+    },
+    {
+      "from": "nrxl5s.pcash",
+      "to": "4store.pcash",
+      "amount": 39.946,
+      "symbol": "USDCASH",
+      "memo": "order_id: ac2e0c17-19f4-4893-832f-c2439d000904",
+      "timestamp": "2026-12-31 20:12 (UTC+5)",
+      "timestamp_sort": "2026-12-31T15:12:27.000",
+      "trx_id": "a9f05f1de38b1f90e56bb02edce600b213ecf8dfb0df79c6aa4402bcb230e1a1",
+      "seq_for_address": 1,
+      "expected_price": 39.9455,
+      "price_diff": 0.0005,
+      "suspicious": false
+    },
+    {
+      "from": "oshikk.pcash",
+      "to": "4store.pcash",
+      "amount": 39.937,
+      "symbol": "USDCASH",
+      "memo": "order_id: 13b8ccff-ca59-47d9-814a-31c980a4922f",
+      "timestamp": "2026-12-31 20:12 (UTC+5)",
+      "timestamp_sort": "2026-12-31T15:12:16.000",
+      "trx_id": "97947642190ff8db1e3e7bba1b1d6b63143ea93c7be084cc3b425c5d4272cf5d",
+      "seq_for_address": 1,
+      "expected_price": 39.9473,
+      "price_diff": -0.0103,
+      "suspicious": false
+    },
+    {
+      "from": "w2o3qn.pcash",
+      "to": "4store.pcash",
+      "amount": 39.937,
+      "symbol": "USDCASH",
+      "memo": "order_id: a5639d00-238f-4dc0-88fa-b44a9e8b9d3d",
+      "timestamp": "2026-12-31 20:12 (UTC+5)",
+      "timestamp_sort": "2026-12-31T15:12:54.500",
+      "trx_id": "b27a5f68ee5104c5853a068c4df57d4828a08200955e2ffedc9efab4d3a518b9",
+      "seq_for_address": 1,
+      "expected_price": 39.9409,
+      "price_diff": -0.0039,
+      "suspicious": false
+    },
+    {
+      "from": "wgm4ik.pcash",
+      "to": "4store.pcash",
+      "amount": 39.928,
+      "symbol": "USDCASH",
+      "memo": "order_id: 25f7a67c-701f-40e7-81e7-2da7e978f443",
+      "timestamp": "2026-12-31 20:13 (UTC+5)",
+      "timestamp_sort": "2026-12-31T15:13:45.000",
+      "trx_id": "fcf9e956d0430806205355fbf8001633bb22adf8ddab16b745fcfa090605b894",
+      "seq_for_address": 1,
+      "expected_price": 39.9325,
+      "price_diff": -0.0045,
       "suspicious": false
     }
   ]
